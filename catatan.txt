@@ -1,0 +1,4 @@
+pada folder ini terdapat system 
+1. pembayaran yang datanya tersimpan di google sheet pada akun acarya
+2. saat selesai mengunput data maka ada notanya juga
+3. terdapat gamabr logo acarya kost
